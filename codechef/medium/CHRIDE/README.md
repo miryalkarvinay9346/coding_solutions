@@ -75,12 +75,16 @@ Chef takes 6 rides, so one is free. He pays for $5$ rides: $5 \cdot 10 = 50$, an
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:32:05.052Z  
+**Submitted:** 2026-11-30T13:33:52.082Z  
 
 ```py
 # cook your dish here
 x,p,m=map(int,input().split())
-
+if x<5:
+    print("NO")
+else:
+    
+    
 ```
 
 ---
