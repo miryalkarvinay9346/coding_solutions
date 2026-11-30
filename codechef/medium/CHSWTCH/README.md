@@ -64,7 +64,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T14:12:52.136Z  
+**Submitted:** 2026-11-30T14:18:58.150Z  
 
 ```py
 # cook your dish here
@@ -72,6 +72,7 @@ for _ in range(int(input())):
     n,m=map(int,input().split())
     f=list(map(int,input().split()))
     c=list(map(int,input().split()))
+    s=0
     
 ```
 
