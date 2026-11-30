@@ -8,4 +8,4 @@ for _ in range(int(input())):
     for i in c:
         a.append(i)
     a.sort()
-    print(a)
+    c=1
