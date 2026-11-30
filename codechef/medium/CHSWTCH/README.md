@@ -64,7 +64,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T14:27:40.162Z  
+**Submitted:** 2026-11-30T14:33:57.415Z  
 
 ```py
 # cook your dish here
@@ -79,6 +79,7 @@ for _ in range(int(input())):
     a.sort()
     cur=1
     p=1
+    c=set(c)
     for k in a:
         if k in c:
             p=2
