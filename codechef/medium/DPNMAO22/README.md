@@ -54,6 +54,7 @@ There are no consonants to rearrange, so there is exactly $1$ arrangement.
 ### Sample 3:
 Input
 Output
+Copy to clipboard
 
 ```
 BANANA
@@ -81,12 +82,19 @@ The valid arrangements are:
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:38:33.861Z  
+**Submitted:** 2026-11-30T14:05:33.990Z  
 
 ```py
 # cook your dish here
 s=input()
-
+c=0
+for i in s:
+    if i not in "AEIOU":
+        c+=1
+f=1
+for i in range(2,c+1):
+    f=f*i
+print(f)
 ```
 
 ---
