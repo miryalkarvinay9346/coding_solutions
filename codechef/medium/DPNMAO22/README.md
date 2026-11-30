@@ -54,7 +54,6 @@ There are no consonants to rearrange, so there is exactly $1$ arrangement.
 ### Sample 3:
 Input
 Output
-Copy to clipboard
 
 ```
 BANANA
@@ -82,7 +81,7 @@ The valid arrangements are:
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T14:05:33.990Z  
+**Submitted:** 2026-11-30T14:05:22.648Z  
 
 ```py
 # cook your dish here
