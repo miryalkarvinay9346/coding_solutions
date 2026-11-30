@@ -10,7 +10,6 @@ for _ in range(int(input())):
     a.sort()
     cur=1
     p=1
-    c=set(c)
     for k in a:
         if k in c:
             p=2
