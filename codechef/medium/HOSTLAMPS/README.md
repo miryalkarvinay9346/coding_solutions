@@ -63,7 +63,7 @@ In the end, $3$ lamps are on.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:07:09.469Z  
+**Submitted:** 2026-12-02T15:07:38.982Z  
 
 ```py
 # cook your dish here
