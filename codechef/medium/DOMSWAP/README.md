@@ -71,12 +71,14 @@ In total, $6 + 2 + 3 = 11$ pairs change.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:14:20.030Z  
+**Submitted:** 2026-12-02T15:18:45.997Z  
 
 ```py
 # cook your dish here
 for _ in range(int(input())):
     n,x,y=map(int,input().split())
+    a=list(map(int,input().split()))
+    b=list(map(int,input().split()))
     
 ```
 
