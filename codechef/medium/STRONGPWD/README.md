@@ -65,25 +65,14 @@ xxxxyyzzzz
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:11:20.663Z  
+**Submitted:** 2026-12-02T14:51:26.663Z  
 
 ```py
 # cook your dish here
 for _ in range(int(input())):
     n=int(input())
     s=input()
-    c=0
-    k=1
-    for i in range(n-1):
-        #k=0
-        if s[i]==s[i+1]:
-            k+=1
-            if k==3:
-                c+=1
-                k=0
-        else:
-            k=1
-    print(c)
+    
 ```
 
 ---
