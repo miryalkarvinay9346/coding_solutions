@@ -63,19 +63,20 @@ In the end, $3$ lamps are on.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:02:28.466Z  
+**Submitted:** 2026-12-02T15:05:02.379Z  
 
 ```py
 # cook your dish here
 for _ in range(int(input())):
-    n=input()
-    a=[0]*n
-    for k in range(1,n):
-        for i in range(k,n,k):
+    n=int(input())
+    a=[0]*(n+1)
+    for k in range(1,n+1):
+        for i in range(k,n+1,k):
             a[i-1]=not a[i-1]
-        if a[k-1]==1:
-            if k+1<=n:
-                a[]
+        if a[k]==1:
+            if k<n:
+                a[k+1]=not a[k+1]
+    print(a.count(1))
         
 ```
 
