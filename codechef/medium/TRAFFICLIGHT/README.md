@@ -61,12 +61,15 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:45:36.360Z  
+**Submitted:** 2026-12-09T14:48:42.379Z  
 
 ```py
 # cook your dish here
 g,r,t=map(int,input().split())
-
+if (t%(g+r))<g:
+    print("GREEN")
+else:
+    print("RED")
 ```
 
 ---
