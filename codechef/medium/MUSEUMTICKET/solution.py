@@ -4,4 +4,7 @@ for _ in range(int(input())):
     a=list(map(int,input().split()))
     t=0
     c=
-    
+    for i in a:
+        c=min(c,i)
+        t+=c
+    print(t)
