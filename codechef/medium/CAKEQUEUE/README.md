@@ -64,7 +64,7 @@ So the customers leave in the order $2, 4, 1, 3$.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:28:53.148Z  
+**Submitted:** 2026-12-09T15:28:57.144Z  
 
 ```py
 # cook your dish here
