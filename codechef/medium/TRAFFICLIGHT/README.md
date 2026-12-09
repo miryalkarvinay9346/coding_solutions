@@ -61,7 +61,7 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:45:27.382Z  
+**Submitted:** 2026-12-09T14:45:36.360Z  
 
 ```py
 # cook your dish here
