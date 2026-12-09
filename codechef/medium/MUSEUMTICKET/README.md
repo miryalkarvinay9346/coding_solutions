@@ -54,7 +54,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:51:33.261Z  
+**Submitted:** 2026-12-09T14:52:27.258Z  
 
 ```py
 # cook your dish here
@@ -63,7 +63,10 @@ for _ in range(int(input())):
     a=list(map(int,input().split()))
     t=0
     c=
-    
+    for i in a:
+        c=min(c,i)
+        t+=c
+    print(t)
 ```
 
 ---
