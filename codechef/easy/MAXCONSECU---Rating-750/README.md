@@ -50,20 +50,21 @@ The two `1`s at positions 2 and 3 are consecutive, so the maximum streak is `2`.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T04:16:31.375Z  
+**Submitted:** 2026-12-11T04:17:47.149Z  
 
 ```py
 def findMaxConsecutiveOnes(nums):
    # write code here...
    c=0
    m=0
-   for i in range(0,len(nums)-1):
+   for i in range(len(nums)):
        if nums[i]==1:
            c+=1
            m=max(c,m)
        else:
            c=0
    return m
+
 ```
 
 ---
