@@ -49,9 +49,9 @@ Total number of matches = 7 + 3 + 2 + 1 = 13.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 44 ms  
-**Memory:** 19 MB  
-**Submitted:** 2026-12-14T13:21:08.421Z  
+**Runtime:** 48 ms (beats 39.63%)  
+**Memory:** 18.8 MB (beats 97.33%)  
+**Submitted:** 2026-12-14T13:21:16.136Z  
 
 ```py
 class Solution:
