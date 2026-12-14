@@ -49,19 +49,22 @@ Total number of matches = 7 + 3 + 2 + 1 = 13.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 51 ms (beats 16.44%)  
-**Memory:** 19.1 MB (beats 43.04%)  
-**Submitted:** 2026-12-14T13:20:46.387Z  
+**Runtime:** 44 ms  
+**Memory:** 19 MB  
+**Submitted:** 2026-12-14T13:21:08.421Z  
 
 ```py
 class Solution:
     def numberOfMatches(self, n: int) -> int:
+        return n-1
+        """
         c=0
         while n>1:
             rev=n//2
             c+=rev
             n=n-rev
         return c
+        """
 ```
 
 ---
